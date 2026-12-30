@@ -11,7 +11,7 @@ The base build also includes two peristaltic pumps, allowing the use of syrup in
 
 It is fully 3D-printed and designed to be produced on a common **250 × 250 mm** print bed.
 
---8<-- "machine/beta.md"
+--8<-- "machine/released.md"
 
 <figure markdown>
   ![CocktailBerry MK IV](../../img/mk4/cbmk4.jpeg)

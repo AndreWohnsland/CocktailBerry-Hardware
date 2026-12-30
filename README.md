@@ -30,7 +30,7 @@ are generated from them by the build pipeline. Full specs, parts, and downloads 
 | --------------------------------------------------------------------------------------------- | ------------------------------------ | -------- |
 | [CocktailBerryBoard GPIO](https://hardware.cocktailberry.org/pcbas/cocktailberry-board-gpio/) | GPIO-based, up to 10 circuits        | Released |
 | [CocktailBerryBoard Slim](https://hardware.cocktailberry.org/pcbas/cocktailberry-board-slim/) | Compact GPIO-based, up to 8 circuits | Released |
-| [CocktailBerryBoard I2C](https://hardware.cocktailberry.org/pcbas/cocktailberry-board-i2c/)   | I2C-based, up to 10 circuits         | Beta     |
+| [CocktailBerryBoard I2C](https://hardware.cocktailberry.org/pcbas/cocktailberry-board-i2c/)   | I2C-based, up to 10 circuits         | Released |
 
 **Machines** ([`cad/`](cad)) — 3D-printable machine builds:
 
@@ -38,7 +38,7 @@ are generated from them by the build pipeline. Full specs, parts, and downloads 
 | ------------------------------------------------------------------------ | ------------------------------------------------------ | -------- |
 | [CocktailBerry MK III](https://hardware.cocktailberry.org/machines/mk3/) | Compact footprint with integrated touchscreen support  | Released |
 | [CocktailBerry 2-Go](https://hardware.cocktailberry.org/machines/2-go/)  | Portable Euro Box build with detachable legs           | Released |
-| [CocktailBerry MK IV](https://hardware.cocktailberry.org/machines/mk4/)  | v2 reference build, optional scale + peristaltic pumps | Beta     |
+| [CocktailBerry MK IV](https://hardware.cocktailberry.org/machines/mk4/)  | v2 reference build, optional scale + peristaltic pumps | Released |
 
 # Contributing / How to Help
 
